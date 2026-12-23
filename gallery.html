@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the Aomega Lodges photo gallery. See our facilities, residents, activities, and events that make our communities special.">
+  <meta name="keywords" content="Aomega Lodges gallery, senior living photos, assisted living images, community activities">
+  <meta name="author" content="Aomega Lodges">
+  <meta name="theme-color" content="#7A0019">
+  
+  <meta property="og:title" content="Gallery | Aomega Lodges">
+  <meta property="og:description" content="See life at Aomega Lodges through our photo gallery.">
+  <meta property="og:type" content="website">
+  
+  <title>Gallery | Aomega Lodges</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen" role="status" aria-label="Loading">
+    <div class="loader" aria-hidden="true"></div>
+    <p class="loader-text">Aomega Lodges</p>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top" style="background: transparent;" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="Aomega Lodges Home">
+        <img src="logo.png" alt="Aomega Lodges Logo" class="navbar-logo" style="max-width: 200px;height: 100px;">
+      </a>
+      
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="locations.html">Locations</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <a href="tel:4033832644" class="btn-call" aria-label="Call us at 403-383-2644">
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+            <span>403-383-2644</span>
+          </a>
+          <button class="btn-cta" data-bs-toggle="modal" data-bs-target="#scheduleVisitModal" aria-label="Schedule a visit">
+            <i class="bi bi-calendar-check" aria-hidden="true"></i>
+            <span>Schedule a Visit</span>
+          </button>
+          <button class="dark-mode-toggle" aria-label="Toggle dark mode">
+            <i class="bi bi-moon-fill" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container text-center">
+      <h1 class="page-header-title fade-in-up">Photo Gallery</h1>
+      <p class="page-header-subtitle fade-in-up stagger-1">Glimpses of life, community, and care at Aomega Lodges.</p>
+    </div>
+  </header>
+
+  <!-- Gallery Section -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <!-- Filter Buttons -->
+      <div class="text-center mb-5 fade-in-up">
+        <div class="gallery-filters">
+          <button class="gallery-filter-btn active" data-filter="all">All Photos</button>
+          <button class="gallery-filter-btn" data-filter="facilities">Facilities</button>
+          <button class="gallery-filter-btn" data-filter="residents">Residents</button>
+          <button class="gallery-filter-btn" data-filter="activities">Activities</button>
+          <button class="gallery-filter-btn" data-filter="events">Events</button>
+        </div>
+      </div>
+      
+      <!-- Gallery Grid -->
+      <div class="row g-3">
+        <!-- Facilities -->
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="facilities">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80" 
+               alt="Beautiful dining hall with natural light and elegant furnishings" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="facilities">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" 
+               alt="Cozy common room with fireplace and comfortable seating" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="facilities">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" 
+               alt="Spacious private suite with modern furnishings" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="facilities">
+          <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&q=80" 
+               alt="Modern fitness center with senior-friendly equipment" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="facilities">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&q=80" 
+               alt="Beautiful landscaped garden with walking paths" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="facilities">
+          <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=600&q=80" 
+               alt="Library and reading room with bookshelves" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <!-- Residents -->
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="residents">
+          <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=600&q=80" 
+               alt="Residents enjoying afternoon tea together at a table" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+      
+        
+        
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="residents">
+          <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=600&q=80" 
+               alt="Residents enjoying a warm conversation in the lounge" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="residents">
+          <img src="https://images.unsplash.com/photo-1534531688091-a458257992cb?w=600&q=80" 
+               alt="Residents playing cards together" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <!-- Activities -->
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" 
+               alt="Group fitness class for seniors in the activity room" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=600&q=80" 
+               alt="Art class with residents painting together" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&q=80" 
+               alt="Music therapy session with seniors" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80" 
+               alt="Yoga and stretching class for residents" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&q=80" 
+               alt="Cooking class in the community kitchen" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1529690086133-c8e4bc9e1f6a?w=600&q=80" 
+               alt="Bingo night with excited residents" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <!-- Events -->
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&q=80" 
+               alt="Community celebration with residents and families" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80" 
+               alt="Holiday dinner celebration in the dining hall" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?w=600&q=80" 
+               alt="New Year celebration with fireworks viewing" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=600&q=80" 
+               alt="Summer outdoor barbecue event" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3 gallery-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&q=80" 
+               alt="Wedding anniversary celebration for residents" loading="lazy">
+          <div class="gallery-overlay">
+            <i class="bi bi-zoom-in" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section" id="cta">
+    <div class="container">
+      <div class="cta-banner fade-in-up">
+        <h2 class="cta-title">Want to See More?</h2>
+        <p class="cta-subtitle">Schedule a personal tour and experience Aomega Lodges firsthand.</p>
+        <div class="cta-btn-group">
+          <button class="cta-btn-light" data-bs-toggle="modal" data-bs-target="#scheduleVisitModal">
+            <i class="bi bi-calendar-check" aria-hidden="true"></i>
+            Book a Tour
+          </button>
+          <a href="contact.html" class="cta-btn-outline">
+            <i class="bi bi-envelope" aria-hidden="true"></i>
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-brand">
+            <a class="navbar-brand" href="index.html" aria-label="Aomega Lodges Home">
+              <img src="logo1.jpeg" alt="Aomega Lodges Logo" class="navbar-logo">
+            </a>
+          </div>
+          <p class="footer-desc">Compassionate senior living with dignity and independence. Supporting seniors with safe housing, community engagement, and personalized care since 2011.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>About Us</a></li>
+            <li><a href="locations.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Locations</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Gallery</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Our Locations</h4>
+          <ul class="footer-links">
+            <li><a href="locations.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Aomega Lodge - North</a></li>
+            <li><a href="locations.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Aomega Lodge - South</a></li>
+            <li><a href="locations.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Aomega Lodge - West</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Contact Information</h4>
+          <div class="footer-contact-item">
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+            <span><a href="tel:4033832644" style="color: inherit;">403-383-2644</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+            <span><a href="mailto:info@aomegalodges.ca" style="color: inherit;">info@aomegalodges.ca</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+            <span>1234 Memorial Drive NW<br>Calgary, AB T2N 0A1</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; <span class="current-year"></span> Aomega Lodges. All rights reserved. | Designed with care for seniors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-label="Image lightbox" aria-modal="true">
+    <button class="lightbox-close" aria-label="Close lightbox"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous image"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+    <img src="" alt="" class="lightbox-img">
+    <button class="lightbox-nav lightbox-next" aria-label="Next image"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+  </div>
+
+  <!-- Schedule Visit Modal -->
+  <div class="modal fade" id="scheduleVisitModal" tabindex="-1" aria-labelledby="scheduleVisitModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content" style="border-radius: var(--radius);">
+        <div class="modal-header" style="border-bottom: 1px solid var(--gray-light);">
+          <h5 class="modal-title" id="scheduleVisitModalLabel" style="font-family: var(--font-heading); font-weight: 600; color: var(--primary);">
+            <i class="bi bi-calendar-check me-2" aria-hidden="true"></i>Schedule a Visit
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="visitForm">
+            <div class="mb-3">
+              <label for="visitName" class="form-label">Full Name *</label>
+              <input type="text" class="form-control" id="visitName" required placeholder="Your full name">
+            </div>
+            <div class="mb-3">
+              <label for="visitEmail" class="form-label">Email Address *</label>
+              <input type="email" class="form-control" id="visitEmail" required placeholder="your@email.com">
+            </div>
+            <div class="mb-3">
+              <label for="visitPhone" class="form-label">Phone Number *</label>
+              <input type="tel" class="form-control" id="visitPhone" required placeholder="(403) 000-0000">
+            </div>
+            <div class="mb-3">
+              <label for="visitLocation" class="form-label">Preferred Location</label>
+              <select class="form-select" id="visitLocation">
+                <option value="">Select a location</option>
+                <option value="north">Aomega Lodge - North</option>
+                <option value="south">Aomega Lodge - South</option>
+                <option value="west">Aomega Lodge - West</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="visitDate" class="form-label">Preferred Date</label>
+              <input type="date" class="form-control" id="visitDate">
+            </div>
+            <div class="mb-3">
+              <label for="visitMessage" class="form-label">Additional Notes</label>
+              <textarea class="form-control" id="visitMessage" rows="3" placeholder="Any specific questions or requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn-cta w-100" style="border: none;">
+              <i class="bi bi-send" aria-hidden="true"></i>
+              Request Visit
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

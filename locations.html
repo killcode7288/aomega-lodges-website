@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Aomega Lodges locations across Calgary. Find your perfect senior living community with detailed facility information and maps.">
+  <meta name="keywords" content="Aomega Lodges locations, senior living Calgary, assisted living locations, independent living Calgary">
+  <meta name="author" content="Aomega Lodges">
+  <meta name="theme-color" content="#7A0019">
+  
+  <meta property="og:title" content="Our Locations | Aomega Lodges">
+  <meta property="og:description" content="Find the perfect Aomega Lodge location for your loved one in Calgary.">
+  <meta property="og:type" content="website">
+  
+  <title>Our Locations | Aomega Lodges</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen" role="status" aria-label="Loading">
+    <div class="loader" aria-hidden="true"></div>
+    <p class="loader-text">Aomega Lodges</p>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top" style="background: transparent;" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="Aomega Lodges Home">
+        <img src="logo.png" class="navbar-logo" alt="Aomega Lodges Logo"  style="max-width: 200px;height: 100px;">
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="locations.html">Locations</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <a href="tel:4033832644" class="btn-call" aria-label="Call us at 403-383-2644">
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+            <span>403-383-2644</span>
+          </a>
+          <button class="btn-cta" data-bs-toggle="modal" data-bs-target="#scheduleVisitModal" aria-label="Schedule a visit">
+            <i class="bi bi-calendar-check" aria-hidden="true"></i>
+            <span>Schedule a Visit</span>
+          </button>
+          <button class="dark-mode-toggle" aria-label="Toggle dark mode">
+            <i class="bi bi-moon-fill" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container text-center">
+      <h1 class="page-header-title fade-in-up">Our Locations</h1>
+      <p class="page-header-subtitle fade-in-up stagger-1">Beautiful communities across Calgary designed for comfort, safety, and connection.</p>
+    </div>
+  </header>
+
+  <!-- Locations Overview -->
+  <section class="section" id="locations-overview">
+    <div class="container">
+      <div class="text-center mb-5 fade-in-up">
+        <span class="section-label">Find Your Home</span>
+        <h2 class="section-title">Three Communities, One Commitment</h2>
+        <div class="section-divider mx-auto"></div>
+        <p class="section-subtitle mx-auto">Each Aomega Lodge location offers unique features while maintaining our standard of excellence in care and community.</p>
+      </div>
+      
+      <!-- Location 1: North -->
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-6 fade-in-left">
+          <div class="location-card">
+            <div class="location-img" style="height: 350px;">
+              <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" 
+                   alt="Aomega Lodge North exterior and grounds" loading="lazy">
+              <span class="location-badge">Flagship</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 fade-in-right">
+          <span class="section-label">Northwest Calgary</span>
+          <h2 class="section-title">Aomega Lodge - North</h2>
+          <div class="section-divider"></div>
+          <div class="location-address mb-3">
+            <i class="bi bi-geo-alt-fill" aria-hidden="true" style="color: var(--primary);"></i>
+            <span style="color: var(--gray);">1234 Memorial Drive NW, Calgary, AB T2N 0A1</span>
+          </div>
+          <p class="mb-4" style="color: var(--gray);">Our flagship location, established in 2011, sits in the heart of Northwest Calgary with stunning views of the Bow River and Rocky Mountains. This community features 120 suites across four floors, with beautifully landscaped gardens and walking paths.</p>
+          
+          <h4 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.8rem;">Facility Features</h4>
+          <div class="row g-2 mb-4">
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">120 Private Suites</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Restaurant-Style Dining</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Fitness Center</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Movie Theater</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Library & Reading Room</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Gardens & Walking Paths</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">24/7 Nursing Staff</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Hair Salon & Spa</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="d-flex gap-2 flex-wrap">
+            <button class="btn-cta" data-bs-toggle="modal" data-bs-target="#scheduleVisitModal">
+              <i class="bi bi-calendar-check" aria-hidden="true"></i>
+              Schedule Tour
+            </button>
+            <a href="tel:4033832644" class="btn-call">
+              <i class="bi bi-telephone" aria-hidden="true"></i>
+              Call North Lodge
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Map North -->
+      <div class="map-container mb-5 fade-in-up">
+        <iframe data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2506.5!2d-114.1!3d51.05!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTHCsDAzJzAwLjAiTiAxMTTCsDA2JzAwLjAiVw!5e0!3m2!1sen!2sca!4v1" 
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Aomega Lodge North Location Map"></iframe>
+      </div>
+      
+      <!-- Location 2: South -->
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-6 order-lg-2 fade-in-right">
+          <div class="location-card">
+            <div class="location-img" style="height: 350px;">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" 
+                   alt="Aomega Lodge South modern building" loading="lazy">
+              <span class="location-badge" style="background: var(--primary); color: var(--light);">Newest</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 order-lg-1 fade-in-left">
+          <span class="section-label">Southeast Calgary</span>
+          <h2 class="section-title">Aomega Lodge - South</h2>
+          <div class="section-divider"></div>
+          <div class="location-address mb-3">
+            <i class="bi bi-geo-alt-fill" aria-hidden="true" style="color: var(--primary);"></i>
+            <span style="color: var(--gray);">5678 Macleod Trail SE, Calgary, AB T2H 0L9</span>
+          </div>
+          <p class="mb-4" style="color: var(--gray);">Opened in 2019, our South Calgary location represents the future of senior living. This modern facility features cutting-edge technology integration, smart home features in every suite, and a focus on active, independent living with support when needed.</p>
+          
+          <h4 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.8rem;">Facility Features</h4>
+          <div class="row g-2 mb-4">
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">100 Modern Suites</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Smart Home Technology</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Indoor Swimming Pool</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Yoga & Meditation Studio</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Game Room & Lounge</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Rooftop Terrace</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Pet-Friendly</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Underground Parking</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="d-flex gap-2 flex-wrap">
+            <button class="btn-cta" data-bs-toggle="modal" data-bs-target="#scheduleVisitModal">
+              <i class="bi bi-calendar-check" aria-hidden="true"></i>
+              Schedule Tour
+            </button>
+            <a href="tel:4033832645" class="btn-call">
+              <i class="bi bi-telephone" aria-hidden="true"></i>
+              Call South Lodge
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Map South -->
+      <div class="map-container mb-5 fade-in-up">
+        <iframe data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2506.5!2d-114.07!3d50.99!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTDCsDU5JzI0LjAiTiAxMTTCsDA0JzEyLjAiVw!5e0!3m2!1sen!2sca!4v1" 
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Aomega Lodge South Location Map"></iframe>
+      </div>
+      
+      <!-- Location 3: West -->
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 fade-in-left">
+          <div class="location-card">
+            <div class="location-img" style="height: 350px;">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" 
+                   alt="Aomega Lodge West surrounded by nature" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 fade-in-right">
+          <span class="section-label">West Calgary</span>
+          <h2 class="section-title">Aomega Lodge - West</h2>
+          <div class="section-divider"></div>
+          <div class="location-address mb-3">
+            <i class="bi bi-geo-alt-fill" aria-hidden="true" style="color: var(--primary);"></i>
+            <span style="color: var(--gray);">9012 17 Avenue SW, Calgary, AB T3E 1A1</span>
+          </div>
+          <p class="mb-4" style="color: var(--gray);">Nestled in the serene West Calgary neighborhood, our West location offers a peaceful retreat surrounded by nature. With direct access to walking trails and parks, this community is perfect for seniors who love the outdoors while enjoying comprehensive care services.</p>
+          
+          <h4 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.8rem;">Facility Features</h4>
+          <div class="row g-2 mb-4">
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">90 Cozy Suites</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Nature Trails Access</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Community Garden</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Arts & Crafts Studio</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Music Room</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Chapel & Meditation Space</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Physical Therapy Room</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill" style="color: var(--primary);" aria-hidden="true"></i>
+                <span style="font-size: 0.9rem;">Guest Suites Available</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="d-flex gap-2 flex-wrap">
+            <button class="btn-cta" data-bs-toggle="modal" data-bs-target="#scheduleVisitModal">
+              <i class="bi bi-calendar-check" aria-hidden="true"></i>
+              Schedule Tour
+            </button>
+            <a href="tel:4033832646" class="btn-call">
+              <i class="bi bi-telephone" aria-hidden="true"></i>
+              Call West Lodge
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Map West -->
+      <div class="map-container mt-5 fade-in-up">
+        <iframe data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2506.5!2d-114.15!3d51.04!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTHCsDAyJzI0LjAiTiAxMTTCsDA5JzAwLjAiVw!5e0!3m2!1sen!2sca!4v1" 
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Aomega Lodge West Location Map"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Table -->
+  <section class="section" id="comparison" style="background: var(--accent);">
+    <div class="container">
+      <div class="text-center mb-5 fade-in-up">
+        <span class="section-label">Compare</span>
+        <h2 class="section-title">Location Comparison</h2>
+        <div class="section-divider mx-auto"></div>
+        <p class="section-subtitle mx-auto">Quick overview to help you choose the right community.</p>
+      </div>
+      
+      <div class="table-responsive fade-in-up">
+        <table class="table table-hover" style="background: var(--light); border-radius: var(--radius); overflow: hidden;">
+          <thead style="background: var(--primary); color: var(--light);">
+            <tr>
+              <th style="padding: 1rem;">Feature</th>
+              <th style="padding: 1rem; text-align: center;">North</th>
+              <th style="padding: 1rem; text-align: center;">South</th>
+              <th style="padding: 1rem; text-align: center;">West</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 1rem; font-weight: 500;">Number of Suites</td>
+              <td style="padding: 1rem; text-align: center;">120</td>
+              <td style="padding: 1rem; text-align: center;">100</td>
+              <td style="padding: 1rem; text-align: center;">90</td>
+            </tr>
+            <tr>
+              <td style="padding: 1rem; font-weight: 500;">Care Types</td>
+              <td style="padding: 1rem; text-align: center;">Assisted & Independent</td>
+              <td style="padding: 1rem; text-align: center;">Assisted & Independent</td>
+              <td style="padding: 1rem; text-align: center;">All Care Levels</td>
+            </tr>
+            <tr>
+              <td style="padding: 1rem; font-weight: 500;">Swimming Pool</td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-x-circle" style="color: var(--gray);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-x-circle" style="color: var(--gray);"></i></td>
+            </tr>
+            <tr>
+              <td style="padding: 1rem; font-weight: 500;">Pet Friendly</td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+            </tr>
+            <tr>
+              <td style="padding: 1rem; font-weight: 500;">Underground Parking</td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-x-circle" style="color: var(--gray);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-x-circle" style="color: var(--gray);"></i></td>
+            </tr>
+            <tr>
+              <td style="padding: 1rem; font-weight: 500;">Guest Suites</td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-x-circle" style="color: var(--gray);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-x-circle" style="color: var(--gray);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+            </tr>
+            <tr>
+              <td style="padding: 1rem; font-weight: 500;">Memory Care</td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+              <td style="padding: 1rem; text-align: center;"><i class="bi bi-check-circle-fill" style="color: var(--primary);"></i></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-brand">
+            <a class="navbar-brand" href="index.html" aria-label="Aomega Lodges Home">
+              <img src="logo1.jpeg" alt="Aomega Lodges Logo" class="navbar-logo">
+            </a>
+          </div>
+          <p class="footer-desc">Compassionate senior living with dignity and independence. Supporting seniors with safe housing, community engagement, and personalized care since 2011.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>About Us</a></li>
+            <li><a href="locations.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Locations</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Gallery</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Our Locations</h4>
+          <ul class="footer-links">
+            <li><a href="locations.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Aomega Lodge - North</a></li>
+            <li><a href="locations.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Aomega Lodge - South</a></li>
+            <li><a href="locations.html"><i class="bi bi-chevron-right" aria-hidden="true"></i>Aomega Lodge - West</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Contact Information</h4>
+          <div class="footer-contact-item">
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+            <span><a href="tel:4033832644" style="color: inherit;">403-383-2644</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+            <span><a href="mailto:info@aomegalodges.ca" style="color: inherit;">info@aomegalodges.ca</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+            <span>1234 Memorial Drive NW<br>Calgary, AB T2N 0A1</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; <span class="current-year"></span> Aomega Lodges. All rights reserved. | Designed with care for seniors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Schedule Visit Modal -->
+  <div class="modal fade" id="scheduleVisitModal" tabindex="-1" aria-labelledby="scheduleVisitModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content" style="border-radius: var(--radius);">
+        <div class="modal-header" style="border-bottom: 1px solid var(--gray-light);">
+          <h5 class="modal-title" id="scheduleVisitModalLabel" style="font-family: var(--font-heading); font-weight: 600; color: var(--primary);">
+            <i class="bi bi-calendar-check me-2" aria-hidden="true"></i>Schedule a Visit
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="visitForm">
+            <div class="mb-3">
+              <label for="visitName" class="form-label">Full Name *</label>
+              <input type="text" class="form-control" id="visitName" required placeholder="Your full name">
+            </div>
+            <div class="mb-3">
+              <label for="visitEmail" class="form-label">Email Address *</label>
+              <input type="email" class="form-control" id="visitEmail" required placeholder="your@email.com">
+            </div>
+            <div class="mb-3">
+              <label for="visitPhone" class="form-label">Phone Number *</label>
+              <input type="tel" class="form-control" id="visitPhone" required placeholder="(403) 000-0000">
+            </div>
+            <div class="mb-3">
+              <label for="visitLocation" class="form-label">Preferred Location</label>
+              <select class="form-select" id="visitLocation">
+                <option value="">Select a location</option>
+                <option value="north">Aomega Lodge - North</option>
+                <option value="south">Aomega Lodge - South</option>
+                <option value="west">Aomega Lodge - West</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="visitDate" class="form-label">Preferred Date</label>
+              <input type="date" class="form-control" id="visitDate">
+            </div>
+            <div class="mb-3">
+              <label for="visitMessage" class="form-label">Additional Notes</label>
+              <textarea class="form-control" id="visitMessage" rows="3" placeholder="Any specific questions or requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn-cta w-100" style="border: none;">
+              <i class="bi bi-send" aria-hidden="true"></i>
+              Request Visit
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
